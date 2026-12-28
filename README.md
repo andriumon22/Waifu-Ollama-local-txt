@@ -1,6 +1,6 @@
 # 💬 Waifu Ollama local txt
 
-Cliente de escritorio en **Python (CustomTkinter)** para chatear con modelos locales de **Ollama**, con múltiples chats, memoria, diario propio, voz **XTTS v2** por emociones, monitoreo de audio y temas visuales.
+Cliente de escritorio en **Python (CustomTkinter)** para chatear con modelos locales de **Ollama**, con múltiples chats, memoria, diario propio, voz **XTTS v2** por emociones (según los `*gestos*`), monitoreo de audio y temas visuales.
 
 > ✨ Pensado para conversar en local con privacidad, baja latencia y una interfaz personalizable (ideal para escritorio, OBS o VTube Studio).
 
@@ -22,14 +22,14 @@ Cliente de escritorio en **Python (CustomTkinter)** para chatear con modelos loc
 3. Coloca tu voz de referencia como **`speaker.wav`** en la carpeta del proyecto.
 4. Abre **`xtts-Run.bat`** y espera a que cargue (**déjala abierta**).
 5. Ejecuta **`Run-texto.bat`** para abrir la interfaz.
-6. *(Opcional)* Ejecuta **`Crear-acceso.bat`** para crear el acceso directo en el escritorio.
+6. *(Opcional)* Ejecuta **`Crear-acceso.bat`** para crear el acceso directo con icono en el escritorio.
 7. En la app: elige el modelo, ajusta tu nombre, usa **Callar** para cortar la voz o el turno y haz **clic derecho** en una burbuja para copiar el texto.
 
 ---
 
 ## ⚙️ Configuración del modelo (`texto.py`)
 
-En `DEFAULT_MODEL` pon **solo un modelo común o base** instalado en Ollama (por ejemplo, `qwen2.5:7b` o `llama3.1:8b`); solo se usa la primera vez y luego puedes cambiarlo desde la ventana. Si quieres un modelo personalizado (con personalidad o prompt propio), **créalo tú** con tu propio `Modelfile` / `ollama create` en lugar de meterlo como valor base por defecto.
+En `DEFAULT_MODEL` pon **solo un modelo común o base** instalado en Ollama (por ejemplo, `qwen2.5:7b` o `llama3.1:8b`); solo se usa la primera vez y luego puedes cambiarlo desde la ventana. Si quieres un modelo personalizado (con personalidad o prompt propio), **créalo tú** con tu propio `Modelfile` / `ollama create` en lugar de dejarlo como valor base por defecto.
 
 ---
 
@@ -48,6 +48,13 @@ En **Ajustes y apariencia** puedes configurar:
 - 🔇 **Sin voz:** verifica que `xtts-Run.bat` siga abierto y haya terminado de iniciar.
 - 📉 **GPU por debajo del 100 %:** reduce `num_ctx` o `num_batch` en el script.
 - ❌ **No abre:** lanza el script desde `cmd` con el Python del `venv` para ver el error.
+
+---
+
+## 📄 Licencias
+
+- El código usa la licencia del archivo **`LICENSE`**.
+- El modelo de voz **XTTS v2** tiene su propia licencia (**CPML**), que no permite uso comercial.
 
 ---
 
